@@ -1,0 +1,14 @@
+.product-rail { padding: 1.6rem 0; }
+
+.rail-heading { margin-bottom: 0.9rem; }
+
+.rail-heading h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.rail-heading p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}

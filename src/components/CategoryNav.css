@@ -1,0 +1,40 @@
+.category-nav {
+  position: sticky;
+  top: 64px;
+  z-index: 20;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0.7rem 0;
+}
+
+.category-nav-inner {
+  gap: 0.6rem;
+  padding-bottom: 0.1rem;
+}
+
+.category-pill {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+  scroll-snap-align: start;
+}
+
+.category-pill:hover { border-color: var(--accent); }
+
+.category-pill.active {
+  background: var(--gradient);
+  color: #fff;
+  border-color: transparent;
+}
+
+.category-icon { font-size: 1rem; }

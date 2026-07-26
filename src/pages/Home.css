@@ -1,0 +1,35 @@
+.skeleton-row {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding: 1.6rem 0;
+}
+
+.error-note {
+  color: #dc2626;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.empty-note {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 1rem 0 2rem;
+}
+
+.product-grid-section {
+  padding: 1.6rem 0 2.5rem;
+}
+
+.grid-heading {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1rem;
+}
+
+.product-grid .product-card { width: 100%; }
